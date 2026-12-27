@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-lKgLlJAd.js","assets/index-BAMZHtyU.js","assets/index-CIyqYWge.css"])))=>i.map(i=>d[i]);
+import{r as a,_ as e}from"./index-BAMZHtyU.js";var t;(function(r){r.WHITE="#FFFFFF",r.BLACK="#000000",r.TRANSPARENT="transparent"})(t||(t={}));const n=a("NavigationBar",{web:()=>e(()=>import("./web-lKgLlJAd.js"),__vite__mapDeps([0,1,2])).then(r=>new r.NavigationBarWeb)});export{n as NavigationBar,t as NavigationBarColor};
